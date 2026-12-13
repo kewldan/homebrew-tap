@@ -1,9 +1,9 @@
 cask "tether" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "8468496476596b50439ccc0f05d678b61d0e47b670728fb1c4094be99f74c92e",
-         intel: "511ab189bb9ce7843c60a303b4637e9a974c04cd1e4ebbce72f63b668125a9e1"
+  version "0.1.2"
+  sha256 arm:   "739930aeba0634c15bc9f667bfeacf969d72245a3353a9f0e549dab6ea29f461",
+         intel: "635d724eac9aac754ca156be351a2a7f8ec64baf0f41179a833f601b9024581d"
 
   url "https://github.com/kewldan/tether/releases/download/v#{version}/Tether_#{version}_#{arch}.dmg"
   name "Tether"
